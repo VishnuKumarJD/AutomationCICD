@@ -3,13 +3,14 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="rahulshettyacademy.tests.EndToEndTest">
+      <class name="rahulshettyacademyO.tests.errorValidationTest">
         <methods>
-          <include name="initializeDriver"/>
-          <include name="closeBrowser"/>
           <include name="prodErrorValidationTest"/>
+          <include name="zerrorValidationTest"/>
+          <include name="closeBrowser"/>
+          <include name="initializeDriver"/>
         </methods>
-      </class> <!-- rahulshettyacademy.tests.EndToEndTest -->
+      </class> <!-- rahulshettyacademyO.tests.errorValidationTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
